@@ -1,0 +1,5 @@
+.venv
+main.py
+scanned_texts
+config.bat
+node_modules
